@@ -1,0 +1,20 @@
+.confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+.confirm-dialog {
+  background: white;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  width: 92%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.confirm-dialog h3 { margin: 0 0 8px 0 }
+.confirm-dialog p { color: var(--gray-700); margin: 0 0 12px 0 }
+.confirm-actions { display:flex; gap:8px; justify-content: flex-end }
